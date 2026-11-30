@@ -5,6 +5,9 @@
 **Track:** Challenge A — Attendee Growth (Bengaluru)  
 **North Star Metric:** Verified Unique External Attendees  
 **Growth Loop:** `Measure → Diagnose → Experiment → Execute → Learn → Scale`
+**Live demo: https://festpilot-ai.onrender.com/**
+
+> Hosted on a free server: the first load after idle can take 30 to 60 seconds. Sandbox edits and tasks may reset when the server restarts.
 
 ---
 
@@ -24,7 +27,7 @@ All metrics are computed deterministically from SQLite (`data/festpilot.sqlite`)
 |---|---|---|
 | **Deduplication** | Deduplicate by stable ID (`activity_id`, `history_id`, `event_id`, etc.) | Removed 2 `daily_marketing`, 4 `registration_history`, 20 `checkins` duplicates; skipped blank rows |
 | **External Filtering** | `person_type = 'external'` only | Excluded 40 `internal`, 10 `staff`, 10 `test` accounts (`3,625` external of `3,685` total) |
-| **Registrations** | Unique external `person_id` in `registrations` | `2,800` (vs `3,200` revised target; `2,800` launch target) |
+| **Registrations** | Unique external `person_id` in `registrations` | `2,800` (vs `3,200` revised target) |
 | **Latest Status** | Latest `effective_at <= EOD IST` per `registration_id` | `2,500` confirmed, `183` cancelled, `88` waitlisted, `29` interested |
 | **Verified Attendees (North Star)** | `COUNT(DISTINCT person_id)` where `result='admitted'` AND `verification='verified'` AND `person_type='external'` | **`2,050`** (`1,925` campaign-attributed + `125` walk-ins; vs `2,200` revised target) |
 | **Net Marketing Spend** | `SUM(marketing_spend_inr)` including 4 negative-spend credit rows (`₹-6,500`) | **`₹274,000`** (`₹133.66` blended CPA, `₹97.86` CPR) |
@@ -55,10 +58,13 @@ All metrics are computed deterministically from SQLite (`data/festpilot.sqlite`)
 - **Frontend (`src/`):** Next.js 13.5 App Router, TypeScript, Tailwind CSS, Recharts.
   - **7 Views:** Growth Overview, Campaign Intelligence (with Sandbox spend/budget editor), Historical Time Machine (IST EOD snapshots), Growth Simulator (Downside/Base/Stretch + 4,500 capacity guard), Experiment Lab, Execution Manager (Table + Kanban CRUD), and AI Growth Copilot.
   - **3 Isolated Workspaces:** `historical` (immutable), `sandbox` (editable with 1-click reset), `future` (Bengaluru 2026 simulation).
-- **Backend (`server.py` + `data/festpilot.sqlite`):** Deterministic Python SQLite analytics engine + Gemini Function Calling (`/api/copilot`) with built-in deterministic fallback, prompt-injection guard, confirmation-token deduplication, and `historical` write protection.
+- **Backend (`server.py` + `data/festpilot.sqlite`):** Deterministic Python SQLite analytics engine + Gemini Function Calling (`/api/copilot`) with built-in deterministic fallback, prompt-injection guard, confirmation-token deduplication, and `historical` write protection. Gemini availability depends on the configured API key; each Copilot answer is labelled as Gemini or deterministic fallback.
 - **PostgreSQL / Supabase Ready:** Full DDL in `supabase/schema.sql`.
 
 ---
+## Deployment
+
+The app is deployed on Render as one Docker container (see `Dockerfile`). Python `server.py` runs the analytics and AI Copilot on port 3001, and Next.js serves the UI and proxies `/api` requests to it. The dataset is imported into SQLite at build time. Set `GEMINI_API_KEY` and `GEMINI_MODEL` as environment variables to enable live Gemini; without them the Copilot uses its labelled deterministic fallback.
 
 ## 5. Setup & Local Run Commands
 
@@ -78,6 +84,8 @@ python server.py
 # 5. Build and start Next.js UI (Terminal 2, port 3000)
 npm run build
 npm run start
+
+# Attendee Dataset.xlsx is included in the repo root; the import script reads it from there.
 ```
 
 Open `http://localhost:3000`. To enable live Gemini function calling, copy `.env.example` to `.env` and set `GEMINI_API_KEY`.
