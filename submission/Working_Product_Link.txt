@@ -2,7 +2,7 @@ FestPilot AI — Working Product & Demo Instructions
 Candidate: GUGULOTHU SRINIVAS
 GitHub: https://github.com/srinivasgugulothu
 
-Deployment Link: PENDING (Local verified build; deploy to Vercel/Render/Railway after final review)
+Deployment Link: http://localhost:3000.
 
 Local Run Instructions:
 1. Ensure Python 3.10+ and Node.js 16+ are installed.
