@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Growth Strategy — CampusFest Bengaluru (Gugulothu Srinivas)</title>
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Inter, system-ui, sans-serif; background: #0b0f19; color: #e5e7eb; }
+  .slide {
+    width: 13.333in;
+    height: 7.5in;
+    padding: 0.42in 0.55in;
+    page-break-after: always;
+    background: linear-gradient(135deg, #0b0f19 0%, #111827 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .slide:last-child { page-break-after: auto; }
+  .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #1f2937; padding-bottom: 10px; }
+  .tag { font-size: 10pt; font-weight: 700; color: #818cf8; text-transform: uppercase; letter-spacing: 1px; }
+  h1 { font-size: 22pt; font-weight: 800; color: #ffffff; margin-top: 2px; }
+  .meta { text-align: right; font-size: 9.5pt; color: #9ca3af; }
+  .meta strong { color: #e5e7eb; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; flex: 1; margin-top: 12px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; flex: 1; margin-top: 12px; }
+  .card { background: #161e2e; border: 1px solid #263147; border-radius: 10px; padding: 12px 14px; }
+  .card h3 { font-size: 11pt; font-weight: 700; color: #a5b4fc; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 10px; }
+  .kpi { background: #1e293b; border-radius: 8px; padding: 8px 10px; border-left: 3px solid #6366f1; }
+  .kpi .val { font-size: 16pt; font-weight: 800; color: #ffffff; }
+  .kpi .lbl { font-size: 8.5pt; color: #9ca3af; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+  th { text-align: left; color: #9ca3af; font-weight: 600; border-bottom: 1px solid #374151; padding: 5px 6px; font-size: 8pt; text-transform: uppercase; }
+  td { padding: 5px 6px; border-bottom: 1px solid #1f2937; color: #e5e7eb; vertical-align: top; }
+  ul { padding-left: 16px; font-size: 9.2pt; line-height: 1.42; color: #d1d5db; }
+  li { margin-bottom: 4px; }
+  strong { color: #ffffff; }
+  .pill { display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: 8pt; font-weight: 700; }
+  .green { background: #064e3b; color: #6ee7b7; }
+  .amber { background: #78350f; color: #fcd34d; }
+  .red { background: #7f1d1d; color: #fca5a5; }
+  .blue { background: #1e3a8a; color: #93c5fd; }
+  .footer { display: flex; justify-content: space-between; font-size: 8.5pt; color: #6b7280; border-top: 1px solid #1f2937; padding-top: 6px; margin-top: 8px; }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1 -->
+<section class="slide">
+  <div class="header">
+    <div>
+      <div class="tag">Slide 1 of 3 · Challenge A: Attendee Growth · FestPilot AI</div>
+      <h1>How High Can We Aim? — Bengaluru CampusFest Growth Model</h1>
+    </div>
+    <div class="meta">
+      <div><strong>GUGULOTHU SRINIVAS</strong></div>
+      <div>RISA Labs Growth APM Assignment</div>
+      <div>North Star: Verified Unique External Attendees</div>
+    </div>
+  </div>
+
+  <div class="kpi-row">
+    <div class="kpi"><div class="val">3,200</div><div class="lbl">Base Target (+56% vs 2,050)</div></div>
+    <div class="kpi"><div class="val">4,000</div><div class="lbl">Stretch Target (89% of 4.5k Cap)</div></div>
+    <div class="kpi"><div class="val">₹300k</div><div class="lbl">8-Week Budget (₹93.8 Base CPA)</div></div>
+    <div class="kpi"><div class="val">4,500</div><div class="lbl">Hard Venue Capacity Limit</div></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>1. City Choice: Bengaluru &amp; Audience Sizing</h3>
+      <ul>
+        <li><strong>Why Bengaluru:</strong> Highest density of engineering/degree colleges in India (100+ campuses within 25 km, e.g., IISc, RVCE, BMSCE, PES, Christ, IIIT-B), 1.5M+ student &amp; early-career tech base (AISHE), high UPI/WhatsApp adoption, and strong weekend fest culture.</li>
+        <li><strong>TAM → SAM → SOM (Labelled Estimates):</strong> ~180k addressable UG/PG students in metro Bengaluru (TAM) → <strong>45,000</strong> active tech/cultural club &amp; fest-attending students (SAM) → <strong>6,200</strong> identified external leads in 8 weeks (SOM, ~13.8% of SAM).</li>
+        <li><strong>Prioritized Segments:</strong> (1) Engineering &amp; Tech Clubs (high intent, 91.7% show-up in historical data), (2) Peer/Squad Referrals (₹69.09 CPA), (3) Warm Tech/Design Communities.</li>
+      </ul>
+      <h3 style="margin-top:10px;">2. Historical Baseline Audit (CampusFest 2025)</h3>
+      <ul>
+        <li><strong>Reconciled Actuals:</strong> 3,625 external identified → 2,800 registered → 2,500 confirmed → <strong>2,050 verified unique external attendees</strong> (1,925 campaign + 125 walk-in) vs 2,200 target.</li>
+        <li><strong>Net Spend:</strong> ₹274,000 (incl. ₹-6,500 credits) → <strong>₹133.66 CPA</strong>.</li>
+        <li><strong>Key Bottleneck:</strong> Paid Social consumed 34% of spend (₹93k) at <strong>₹273.53 CPA</strong> (58.6% show-up); Creator Partners hit <strong>₹337.14 CPA</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>3. Bottom-Up Quantitative Funnel (8 Weeks, 5-Member Team)</h3>
+      <table>
+        <thead>
+          <tr><th>Funnel Stage</th><th>Downside</th><th>Base Case</th><th>Stretch</th><th>Assumption</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Impressions / Reach</strong></td><td>650,000</td><td>820,000</td><td>1,050,000</td><td>Campus + Peer + Digital</td></tr>
+          <tr><td><strong>Identified External</strong></td><td>4,800</td><td>6,200</td><td>7,400</td><td>15+ campus MoUs + viral</td></tr>
+          <tr><td><strong>Registrations</strong></td><td>3,360 (70%)</td><td>4,400 (71%)</td><td>5,320 (72%)</td><td>Simplified 1-tap flow</td></tr>
+          <tr><td><strong>Confirmed</strong></td><td>2,950 (88%)</td><td>3,850 (87.5%)</td><td>4,700 (88%)</td><td>Instant QR confirmation</td></tr>
+          <tr><td><strong>Verified Attendees ⭐</strong></td><td><strong>2,360</strong></td><td><strong>3,200</strong></td><td><strong>4,000</strong></td><td>Show-up: 80% / 83% / 85%</td></tr>
+          <tr><td><strong>Blended CPA</strong></td><td>₹127.12</td><td><strong>₹93.75</strong></td><td>₹75.00</td><td>₹300k / Attendees</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:8.3pt; color:#9ca3af; margin-top:8px;">
+        <strong>Constraints &amp; Feasibility:</strong> Venue cap = 4,500 (Stretch 4,000 leaves 11% buffer for walk-ins). Base 3,200 requires shifting ₹100k+ away from low-ROI Paid/Creator channels into Referrals, College Partnerships, and T-48h Attendance Recovery.
+      </p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Source: Attendee Dataset.xlsx (deduped, external-only, verified+admitted) + Bengaluru AISHE estimates</span>
+    <span>1 / 3</span>
+  </div>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+  <div class="header">
+    <div>
+      <div class="tag">Slide 2 of 3 · Prioritization &amp; Resource Allocation</div>
+      <h1>Where Will You Place Your Bets? (ICE-Ranked Portfolio)</h1>
+    </div>
+    <div class="meta">
+      <div><strong>₹300,000 Budget</strong> = ₹280k Bets + ₹20k Contingency</div>
+      <div>Reconciled: +1,150 Incremental Attendees (Base)</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:10px; flex:1;">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:18%;">Rank &amp; Strategy (ICE)</th>
+          <th style="width:8%;">Budget</th>
+          <th style="width:24%;">Concept &amp; Why It Works</th>
+          <th style="width:14%;">Incr. Target &amp; CPA</th>
+          <th style="width:16%;">Resources &amp; Timeline</th>
+          <th style="width:20%;">Experiment &amp; Primary KPI</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. College Partnerships + Ambassadors</strong><br><span class="pill green">ICE 9.7</span></td>
+          <td><strong>₹90k</strong></td>
+          <td>Co-branded MoUs with 15+ Bengaluru tech/cultural clubs + 30 campus ambassadors. Historical #1 volume &amp; 91.7% show-up.</td>
+          <td><strong>950 attendees</strong><br>(~₹95 CPA)</td>
+          <td>2 Owners (Meera + 1)<br>Weeks 1–8</td>
+          <td>A/B: Club-exclusive workshop seats vs generic invite.<br><strong>KPI:</strong> Verified CPA ≤ ₹100</td>
+        </tr>
+        <tr>
+          <td><strong>2. Student Referrals (Squad Pass)</strong><br><span class="pill green">ICE 8.7</span></td>
+          <td><strong>₹65k</strong></td>
+          <td>2-sided "Squad 2+1" priority entry incentive. Historical best CPA (₹69.09). Compounds post-registration.</td>
+          <td><strong>820 attendees</strong><br>(~₹79 CPA)</td>
+          <td>1 Owner (Dev)<br>Weeks 2–8</td>
+          <td>50/50 split: Squad priority pass vs standard link.<br><strong>KPI:</strong> Viral coeff ≥ 1.3</td>
+        </tr>
+        <tr>
+          <td><strong>3. Attendance Recovery &amp; Reconfirmation</strong><br><span class="pill blue">ICE 8.0</span></td>
+          <td><strong>₹25k</strong></td>
+          <td>T-48h &amp; T-12h WhatsApp one-tap QR reconfirmation + waitlist auto-backfill. Recovers 23% historical no-shows.</td>
+          <td><strong>+260 recovered*</strong><br>(₹96/recovered)</td>
+          <td>1 Owner (Meera)<br>Weeks 6–8</td>
+          <td>Holdout control (20%) vs WhatsApp+QR treatment (80%).<br><strong>KPI:</strong> Show-up ≥ 84%</td>
+        </tr>
+        <tr>
+          <td><strong>4. Community-Led Distribution</strong><br><span class="pill amber">ICE 7.7</span></td>
+          <td><strong>₹55k</strong></td>
+          <td>Targeted seeding in Bengaluru dev, AI, design &amp; music Discord/WhatsApp communities with curated track previews.</td>
+          <td><strong>520 attendees</strong><br>(~₹106 CPA)</td>
+          <td>1 Owner (Nisha)<br>Weeks 2–7</td>
+          <td>Track-specific landing pages vs main page.<br><strong>KPI:</strong> Identified ≥ 750</td>
+        </tr>
+        <tr>
+          <td><strong>5. High-Intent Digital Acquisition</strong><br><span class="pill amber">ICE 6.0</span></td>
+          <td><strong>₹45k</strong></td>
+          <td>Strict search + retargeting only (zero broad cold social). Captures active fest-seekers without Paid Social waste.</td>
+          <td><strong>400 attendees</strong><br>(~₹113 CPA)</td>
+          <td>1 Owner (Arjun)<br>Weeks 3–8</td>
+          <td>High-intent search + retargeting vs broad creative.<br><strong>KPI:</strong> Reg-start ≥ 18%</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:8.4pt; color:#9ca3af; margin-top:6px;">
+      *<strong>No Double-Counting:</strong> Total Base = 950 + 820 + 520 + 400 + 250 (Organic/Walk-in) + 260 (net incremental show-up lift from Recovery on top of base 77% rate) = <strong>3,200 Verified Attendees</strong>. Contingency = ₹20k.
+    </p>
+  </div>
+
+  <div class="grid-2" style="flex:0 0 auto; margin-top:10px;">
+    <div class="card">
+      <h3>Double Down On (High Conviction)</h3>
+      <ul>
+        <li><strong>College Partnerships + Squad Referrals (₹155k, 52% of budget):</strong> Proven sub-₹100 CPA and 86–92% show-up in CampusFest 2025 data.</li>
+        <li><strong>Attendance Recovery (₹25k):</strong> Cheapest marginal attendee — converts already-acquired confirmed leads into gate check-ins.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Deprioritize / Reject (Explicit Tradeoffs)</h3>
+      <ul>
+        <li><strong>Reject Creator Partners (₹0 vs ₹59k historical):</strong> Worst CPA (₹337.14) and high cancellation; 4.9× worse ROI than Referrals.</li>
+        <li><strong>Reject Broad Cold Paid Social &amp; Print/OOH:</strong> 50% no-show rate in historical Paid Social; OOH lacks attribution &amp; fast iteration in 8 weeks.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>ICE = (Impact + Confidence + Ease) / 3 · Budget reconciled: ₹90k + ₹65k + ₹25k + ₹55k + ₹45k + ₹20k contingency = ₹300,000</span>
+    <span>2 / 3</span>
+  </div>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide">
+  <div class="header">
+    <div>
+      <div class="tag">Slide 3 of 3 · Experimentation, Guardrails &amp; Execution Loop</div>
+      <h1>How Will We Know What's Working? (Measure → Diagnose → Act)</h1>
+    </div>
+    <div class="meta">
+      <div><strong>FestPilot AI Command Center</strong></div>
+      <div>Live SQLite + Gemini Function Calling</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:10px; flex:1;">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:17%;">Strategy</th>
+          <th style="width:18%;">Critical Risks</th>
+          <th style="width:18%;">Leading Indicators</th>
+          <th style="width:23%;">Scale / Change / Stop Thresholds</th>
+          <th style="width:24%;">Corrective Action When Metrics Shift</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. College Partnerships</strong></td>
+          <td>Club exam clashes; ambassador inactivity</td>
+          <td>MoUs signed by Wk 2; reg-starts per campus</td>
+          <td><span class="pill green">Scale</span> CPA ≤ ₹95, ≥ 40% reg<br><span class="pill red">Stop</span> CPA &gt; ₹180 by Wk 4</td>
+          <td>Drop inactive campuses at Wk 3; shift ₹20k contingency to top-5 performing clubs.</td>
+        </tr>
+        <tr>
+          <td><strong>2. Student Referrals</strong></td>
+          <td>Gaming / duplicate self-referrals; saturation</td>
+          <td>Share rate within 24h of reg; k-factor</td>
+          <td><span class="pill green">Scale</span> k ≥ 1.3, CPA ≤ ₹80<br><span class="pill red">Stop</span> k &lt; 0.9 or opt-out &gt; 3%</td>
+          <td>Enforce unique college-ID/phone check; swap generic reward for workshop priority seat.</td>
+        </tr>
+        <tr>
+          <td><strong>3. Attendance Recovery</strong></td>
+          <td>Message fatigue; opt-out spike</td>
+          <td>T-48h QR open &amp; tap-to-confirm rate</td>
+          <td><span class="pill green">Scale</span> Uplift ≥ +5pp vs ctrl<br><span class="pill red">Stop</span> Opt-out &gt; 4% or lift &lt; +2pp</td>
+          <td>Auto-promote waitlisted registrants 24h prior for unconfirmed slots; cap nudges at 2.</td>
+        </tr>
+        <tr>
+          <td><strong>4. Community Dist.</strong></td>
+          <td>Link spam bans; low click-to-reg intent</td>
+          <td>Session→Reg-start rate; community CTR</td>
+          <td><span class="pill green">Scale</span> CPA ≤ ₹110<br><span class="pill red">Stop</span> CPA &gt; ₹190 by Wk 4</td>
+          <td>Replace broadcast posts with AMA/speaker Q&amp;A clips; pause low-converting servers.</td>
+        </tr>
+        <tr>
+          <td><strong>5. High-Intent Digital</strong></td>
+          <td>CPC inflation; Paid Social no-show repeat</td>
+          <td>CTR &gt; 2.0%; Reg-start ≥ 18%</td>
+          <td><span class="pill green">Scale</span> CPR ≤ ₹90, Reg-start ≥ 18%<br><span class="pill red">Stop</span> CTR &lt; 1% after 14 days</td>
+          <td>Pause cold ad sets; route 100% of spend to retargeting landing-page abandoners.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="flex:0 0 auto; margin-top:10px;">
+    <div class="card">
+      <h3>FestPilot AI: Insight → Diagnosis → Action Workflow</h3>
+      <ul>
+        <li><strong>Time Machine &amp; Funnel:</strong> EOD IST snapshots catch drop-offs early (no future leakage).</li>
+        <li><strong>AI Copilot (Gemini + Deterministic Engine):</strong> Answers grounded in live SQLite, flags insufficient evidence honestly, and generates <strong>Task Previews</strong>.</li>
+        <li><strong>Explicit Confirmation:</strong> Human-in-the-loop approval creates persistent tasks in Execution Manager with owner, deadline, budget &amp; KPI.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Causal Rigor &amp; Minimum Evidence Rules</h3>
+      <ul>
+        <li><strong>Control vs Treatment:</strong> Every pilot uses holdout control groups (e.g., 20% holdout on T-48h WhatsApp) to separate causal uplift from organic trend.</li>
+        <li><strong>Minimum Sample:</strong> No scale/stop call before n ≥ 200 per arm or 14 days elapsed (unless guardrail breached).</li>
+        <li><strong>Data Hygiene:</strong> Exclude internal/staff/test IDs, dedup retries, and include negative spend credits.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>FestPilot AI · Candidate: Gugulothu Srinivas · Growth Loop: Measure → Diagnose → Experiment → Execute → Learn → Scale</span>
+    <span>3 / 3</span>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.env
+.env.local
+.env*.local
+data/*.sqlite
+data/*.sqlite-journal
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

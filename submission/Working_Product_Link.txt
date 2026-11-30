@@ -1,0 +1,19 @@
+FestPilot AI — Working Product & Demo Instructions
+Candidate: GUGULOTHU SRINIVAS
+GitHub: https://github.com/srinivasgugulothu
+
+Deployment Link: PENDING (Local verified build; deploy to Vercel/Render/Railway after final review)
+
+Local Run Instructions:
+1. Ensure Python 3.10+ and Node.js 16+ are installed.
+2. Import the dataset (creates data/festpilot.sqlite with Historical, Sandbox, and Future workspaces):
+   python scripts/import_dataset.py
+3. Start the Analytics & AI Copilot backend server (port 3001):
+   python server.py
+4. In a second terminal, start the Next.js production server (port 3000):
+   npm run build && npm run start
+5. Open http://localhost:3000 in your browser.
+
+Optional Live Gemini AI:
+- Copy .env.example to .env and set GEMINI_API_KEY=<your-key>.
+- Without GEMINI_API_KEY, the Copilot automatically uses the built-in deterministic analytical fallback engine.
