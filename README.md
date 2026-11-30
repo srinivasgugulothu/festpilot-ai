@@ -4,7 +4,8 @@
 **GitHub:** `srinivasgugulothu`  
 **Track:** Challenge A — Attendee Growth (Bengaluru)  
 **North Star Metric:** Verified Unique External Attendees  
-**Growth Loop:** `Measure → Diagnose → Experiment → Execute → Learn → Scale`
+**Growth Loop:** `Measure → Diagnose → Experiment → Execute → Learn → Scale`  
+
 **Live demo: https://festpilot-ai.onrender.com/**
 
 > Hosted on a free server: the first load after idle can take 30 to 60 seconds. Sandbox edits and tasks may reset when the server restarts.
